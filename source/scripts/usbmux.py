@@ -1,3 +1,4 @@
+from __future__ import annotations
 #!/usr/bin/python3
 
 import sys
@@ -5,6 +6,9 @@ import socket
 import struct
 import select
 import plistlib
+import socket
+import socket
+from socket import AF_INET, SOCK_STREAM, AddressFamily
 
 
 have_plist = True
